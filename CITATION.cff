@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use VDA or this code, please cite the paper below."
+title: "VDA: variational decomposition autoencoding"
+repository-code: "https://github.com/GiannisZgs/VDA"
+license: Apache-2.0
+authors:
+  - family-names: Ziogas
+    given-names: Ioannis N.
+  - family-names: Al Shehhi
+    given-names: Aamna
+  - family-names: Khandoker
+    given-names: Ahsan H.
+  - family-names: Hadjileontiadis
+    given-names: Leontios J.
+preferred-citation:
+  type: article
+  title: "Variational decomposition autoencoding improves disentanglement of latent representations"
+  authors:
+    - family-names: Ziogas
+      given-names: Ioannis N.
+    - family-names: Al Shehhi
+      given-names: Aamna
+    - family-names: Khandoker
+      given-names: Ahsan H.
+    - family-names: Hadjileontiadis
+      given-names: Leontios J.
+  year: 2026
+  journal: "arXiv preprint arXiv:2601.06844"
+  doi: "10.48550/arXiv.2601.06844"
+  url: "https://arxiv.org/abs/2601.06844"

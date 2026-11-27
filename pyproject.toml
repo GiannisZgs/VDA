@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vda"
+version = "0.1.0"
+description = "Variational decomposition autoencoding (VDA): a network-agnostic training objective"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.9"
+dependencies = ["torch>=2.0", "numpy"]
+
+[project.optional-dependencies]
+demo = ["matplotlib", "jupyter", "scipy", "scikit-learn"]
+test = ["pytest"]
+llm = ["transformers", "spacy", "datasets"]
+
+[tool.setuptools]
+packages = ["vda"]
